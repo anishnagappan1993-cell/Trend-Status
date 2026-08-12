@@ -31,7 +31,7 @@ export const DrawerMenu: React.FC<DrawerMenuProps> = ({
                   className="w-full h-full object-cover rounded-[10px]"
                 />
               </div>
-              <span className="text-sm font-extrabold text-white">TREND STATUS</span>
+              <span className="text-sm font-extrabold text-white">BEST STATUS</span>
             </div>
             <button
               onClick={onClose}
@@ -101,7 +101,7 @@ export const DrawerMenu: React.FC<DrawerMenuProps> = ({
               onClick={() => {
                 if (navigator.share) {
                   navigator.share({
-                    title: 'TREND STATUS App',
+                    title: 'BEST STATUS App',
                     text: 'Download best Tamil WhatsApp Statuses, Songs & Quotes!',
                     url: window.location.href,
                   });
@@ -121,7 +121,7 @@ export const DrawerMenu: React.FC<DrawerMenuProps> = ({
           <div className="flex items-center justify-center gap-1 text-xs text-lime-300 font-bold">
             <Sparkles className="w-3.5 h-3.5 text-amber-300" /> Made for Tamil WhatsApp Lovers
           </div>
-          <p className="text-[10px] text-emerald-400/80">v2.4.0 • TREND STATUS App</p>
+          <p className="text-[10px] text-emerald-400/80">v2.4.0 • BEST STATUS App</p>
         </div>
       </div>
     </div>

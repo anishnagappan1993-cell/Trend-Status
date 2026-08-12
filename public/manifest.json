@@ -1,0 +1,21 @@
+{
+  "short_name": "BEST STATUS",
+  "name": "BEST STATUS - பெஸ்ட் தமிழ் வாட்ஸ்அப் ஸ்டேட்டஸ்",
+  "icons": [
+    {
+      "src": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?w=192&h=192&fit=crop&crop=faces",
+      "type": "image/jpeg",
+      "sizes": "192x192"
+    },
+    {
+      "src": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?w=512&h=512&fit=crop&crop=faces",
+      "type": "image/jpeg",
+      "sizes": "512x512"
+    }
+  ],
+  "start_url": "/",
+  "background_color": "#06100b",
+  "theme_color": "#06100b",
+  "display": "standalone",
+  "orientation": "portrait"
+}

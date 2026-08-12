@@ -40,7 +40,7 @@ export const TopNav: React.FC<TopNavProps> = ({
           onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
         >
           <h1 className="text-2xl sm:text-3xl font-black tracking-wider bg-gradient-to-r from-emerald-300 via-lime-300 to-yellow-300 bg-clip-text text-transparent drop-shadow-[0_0_15px_rgba(16,185,129,0.6)] font-sans uppercase">
-            TREND STATUS
+            BEST STATUS
           </h1>
           <span className="text-[11px] sm:text-xs text-emerald-200/90 font-medium tracking-wide flex items-center justify-center gap-1.5 mt-0.5">
             உங்கள் உணர்வுகளை பகிர்ந்துங்கள் <span className="text-red-500">❤️</span>
